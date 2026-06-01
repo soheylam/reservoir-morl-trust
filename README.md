@@ -31,7 +31,6 @@ python code/train_morl.py
 * Python 3.9
 * PyTorch
 * Gymnasium
-* CatBoost
 * NumPy
 * Pandas
 * SciPy
